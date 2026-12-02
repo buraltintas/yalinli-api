@@ -1,5 +1,7 @@
 # yalinli-api
 
+> **Arşiv.** Yalınlı mahalle platformu Aralık 2026'da durduruldu. Bu API artık çalışmıyor; [yalinli.org](https://yalinli.org) salt okunur statik bir arşiv ([yalinli-ui](https://github.com/buraltintas/yalinli-ui)). Kod örnek olsun diye açık. Sürdürmek isteyen burak.altintas＠yahoo.com.tr adresine yazabilir.
+
 Go backend API for the Döşemealtı / Antalya / Yalınlı neighborhood platform.
 
 ## Quick Start
@@ -13,7 +15,7 @@ Server listens on `PORT` (default `8080`).
 
 ## Reused Architecture Note
 
-See [docs/architecture.md](/Users/burakaltintas/Documents/yalinli-api/docs/architecture.md).
+See [docs/architecture.md](docs/architecture.md).
 
 ## Required Env Vars
 
